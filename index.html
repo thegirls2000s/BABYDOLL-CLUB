@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8dce6">
+<title>BABYDOLL CLUB — Y2K Boutique</title>
+<style>
+:root{--pink:#f4b8ce;--pale:#fff1f5;--brown:#4b2c25;--cream:#fffaf7;--muted:#8a655b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Arial,Helvetica,sans-serif}
+header{background:var(--pale);border-bottom:1px solid #e8c7d1;position:sticky;top:0;z-index:5}
+.nav{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brown);font-weight:900;letter-spacing:2px}
+.brand img{width:58px;height:48px;object-fit:contain;mix-blend-mode:multiply}.brand span{font-family:Georgia,serif;font-size:17px}
+nav{display:flex;gap:22px;align-items:center}nav a{color:var(--brown);text-decoration:none;font-size:12px;font-weight:bold;letter-spacing:1.3px}
+nav a:hover{text-decoration:underline}.bag{border:1px solid var(--brown);border-radius:30px;padding:9px 13px;font-size:11px;font-weight:bold}
+.hero{max-width:1120px;margin:26px auto 0;padding:25px 22px 44px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:24px}
+.hero-copy{padding:24px 12px}.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:.98;margin:14px 0;color:var(--brown);font-weight:500}
+.hero p{max-width:440px;line-height:1.7;color:#76564e;font-size:14px}
+.cta{display:inline-block;margin-top:15px;background:var(--brown);color:white;text-decoration:none;padding:14px 22px;border-radius:3px;font-size:11px;letter-spacing:1.5px;font-weight:bold}
+.logo-panel{background:#f6dce5;border:1px solid #e8c4d0;padding:16px;border-radius:48% 48% 5px 5px;text-align:center}
+.logo-panel img{width:100%;max-width:470px;height:auto;display:block;margin:auto}
+.strip{background:var(--pink);text-align:center;padding:12px 10px;font-family:Georgia,serif;font-style:italic;font-size:15px;letter-spacing:1px}
+section{max-width:1120px;margin:0 auto;padding:55px 22px}.section-head{text-align:center;margin-bottom:27px}.section-head small{letter-spacing:3px;font-size:10px}.section-head h2{font:38px Georgia,serif;margin:9px 0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.category{min-height:150px;background:#f8e1e8;border:1px solid #edcbd6;display:flex;align-items:end;padding:17px;text-decoration:none;color:var(--brown);font:24px Georgia,serif;position:relative;overflow:hidden}
+.category:nth-child(2n){background:#ead9d0}.category:after{content:"✧";position:absolute;right:17px;top:8px;font-size:30px;color:#bd8295}
+.shop{background:#fff4f6;max-width:none}.shop-inner{max-width:1120px;margin:auto;padding:0 22px}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px 0 28px}
+.filters button{background:transparent;border:1px solid #b88b80;color:var(--brown);padding:9px 14px;border-radius:30px;font-size:11px;cursor:pointer}
+.filters button.active,.filters button:hover{background:var(--brown);color:white}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.product{background:white;border:1px solid #eed9de;padding:12px}
+.product-art{height:210px;background:linear-gradient(145deg,#f7dce5,#e9cfc3);display:grid;place-items:center;font:54px Georgia,serif;color:#956c63}
+.product h3{font:19px Georgia,serif;margin:13px 0 5px}.product p{font-size:11px;color:var(--muted);margin:0}
+.status{display:inline-block;margin-top:10px;font-size:9px;letter-spacing:1.2px;border:1px solid #d9b5c0;padding:6px 8px}
+.note{text-align:center;color:var(--muted);font-size:12px;line-height:1.6;margin:25px auto 0;max-width:600px}
+footer{background:var(--brown);color:#fff0f4;text-align:center;padding:34px 20px}footer strong{font:26px Georgia,serif;letter-spacing:2px}footer p{font-size:11px;opacity:.8;letter-spacing:1px}
+@media(max-width:700px){.nav{padding:9px 14px}.brand img{width:43px;height:40px}.brand span{font-size:13px}nav{gap:11px}nav a{font-size:9px}.bag{padding:7px 9px;font-size:9px}.hero{grid-template-columns:1fr;padding-top:14px;gap:8px}.hero-copy{text-align:center;padding:12px 4px}.hero p{margin:0 auto}.logo-panel{max-width:460px;margin:auto}.categories{grid-template-columns:repeat(2,1fr)}.category{min-height:120px;font-size:20px}.products{grid-template-columns:1fr 1fr}.product-art{height:145px}}
+@media(max-width:390px){nav{gap:7px}nav a{letter-spacing:.4px}.brand span{display:none}.products{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="brand" href="#"><img src="babydoll-club-logo.png" alt="BABYDOLL CLUB deer logo"><span>BABYDOLL CLUB</span></a>
+<nav><a href="#home">HOME</a><a href="#categories">CATEGORIES</a><a href="#shop">SHOP</a></nav>
+<span class="bag">BAG · 0</span>
+</div></header>
+<main id="home">
+<div class="hero">
+<div class="hero-copy"><div class="eyebrow">A little vintage, a little dreamy</div><h1>YOUR Y2K<br>DAYDREAM.</h1><p>Welcome to BABYDOLL CLUB: a girly throwback to baby tees, denim days, glossy accessories and everything sweet from the 2000s.</p><a class="cta" href="#shop">EXPLORE THE CLUB</a></div>
+<div class="logo-panel"><img src="babydoll-club-logo.png" alt="BABYDOLL CLUB illustrated fawn logo"></div>
+</div>
+<div class="strip">♡ made for the girls who love a little nostalgia ♡</div>
+<section id="categories"><div class="section-head"><small>FIND YOUR FAVORITE</small><h2>The Clubhouse</h2></div>
+<div class="categories"><a class="category" href="#shop">Baby Tees</a><a class="category" href="#shop">Denim</a><a class="category" href="#shop">Accessories</a><a class="category" href="#shop">Going Out</a></div></section>
+<div class="shop" id="shop"><div class="shop-inner"><section><div class="section-head"><small>THE FIRST DROP</small><h2>Shop the mood</h2></div>
+<div class="filters"><button class="active" data-filter="all">ALL</button><button data-filter="tops">TOPS</button><button data-filter="denim">DENIM</button><button data-filter="accessories">ACCESSORIES</button></div>
+<div class="products">
+<article class="product" data-category="tops"><div class="product-art">♡</div><h3>Baby Tees</h3><p>Fitted little throwback tops</p><span class="status">COMING SOON</span></article>
+<article class="product" data-category="denim"><div class="product-art">✧</div><h3>Denim Days</h3><p>Mini skirts and flared fits</p><span class="status">COMING SOON</span></article>
+<article class="product" data-category="accessories"><div class="product-art">☆</div><h3>Pretty Extras</h3><p>Bags, clips and shiny details</p><span class="status">COMING SOON</span></article>
+</div><p class="note">This is the visual storefront preview. Products, prices, ordering and secure checkout must be added before customers can purchase. Do not advertise items as available until you have a real supplier or approved affiliate links.</p>
+</section></div></div>
+</main>
+<footer><strong>BABYDOLL CLUB</strong><p>CHOCOLATE BROWN · BABY PINK · Y2K FOREVER</p></footer>
+<script>
+document.querySelectorAll('.filters button').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+ const filter=button.dataset.filter;
+ document.querySelectorAll('.product').forEach(card=>card.hidden=filter!=='all'&&card.dataset.category!==filter);
+}));
+</script>
+</body></html>
