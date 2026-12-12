@@ -32,10 +32,13 @@ section{max-width:1120px;margin:0 auto;padding:55px 22px}.section-head{text-alig
 .filters button.active,.filters button:hover{background:var(--brown);color:white}
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 .product{background:white;border:1px solid #eed9de;padding:12px}
-.product-art{height:210px;background:linear-gradient(145deg,#f7dce5,#e9cfc3);display:grid;place-items:center;font:54px Georgia,serif;color:#956c63}
+.product-art{height:210px;background:linear-gradient(145deg,#f7dce5,#e9cfc3);display:grid;place-items:center;text-align:center;font:24px Georgia,serif;color:#956c63;letter-spacing:2px}
 .product h3{font:19px Georgia,serif;margin:13px 0 5px}.product p{font-size:11px;color:var(--muted);margin:0}
+.price{font-size:15px;font-weight:bold;margin:11px 0;color:var(--brown)}
+.shop-link{display:inline-block;margin-top:3px;background:var(--brown);color:white;text-decoration:none;padding:11px 15px;font-size:10px;letter-spacing:1.2px;font-weight:bold}
+.shop-link:hover{background:#70483e}
 .status{display:inline-block;margin-top:10px;font-size:9px;letter-spacing:1.2px;border:1px solid #d9b5c0;padding:6px 8px}
-.note{text-align:center;color:var(--muted);font-size:12px;line-height:1.6;margin:25px auto 0;max-width:600px}
+.note{text-align:center;color:var(--muted);font-size:12px;line-height:1.6;margin:25px auto 0;max-width:650px}
 footer{background:var(--brown);color:#fff0f4;text-align:center;padding:34px 20px}footer strong{font:26px Georgia,serif;letter-spacing:2px}footer p{font-size:11px;opacity:.8;letter-spacing:1px}
 @media(max-width:700px){.nav{padding:9px 14px}.brand img{width:43px;height:40px}.brand span{font-size:13px}nav{gap:11px}nav a{font-size:9px}.bag{padding:7px 9px;font-size:9px}.hero{grid-template-columns:1fr;padding-top:14px;gap:8px}.hero-copy{text-align:center;padding:12px 4px}.hero p{margin:0 auto}.logo-panel{max-width:460px;margin:auto}.categories{grid-template-columns:repeat(2,1fr)}.category{min-height:120px;font-size:20px}.products{grid-template-columns:1fr 1fr}.product-art{height:145px}}
 @media(max-width:390px){nav{gap:7px}nav a{letter-spacing:.4px}.brand span{display:none}.products{grid-template-columns:1fr}}
@@ -58,10 +61,22 @@ footer{background:var(--brown);color:#fff0f4;text-align:center;padding:34px 20px
 <div class="shop" id="shop"><div class="shop-inner"><section><div class="section-head"><small>THE FIRST DROP</small><h2>Shop the mood</h2></div>
 <div class="filters"><button class="active" data-filter="all">ALL</button><button data-filter="tops">TOPS</button><button data-filter="denim">DENIM</button><button data-filter="accessories">ACCESSORIES</button></div>
 <div class="products">
-<article class="product" data-category="tops"><div class="product-art">♡</div><h3>Baby Tees</h3><p>Fitted little throwback tops</p><span class="status">COMING SOON</span></article>
-<article class="product" data-category="denim"><div class="product-art">✧</div><h3>Denim Days</h3><p>Mini skirts and flared fits</p><span class="status">COMING SOON</span></article>
-<article class="product" data-category="accessories"><div class="product-art">☆</div><h3>Pretty Extras</h3><p>Bags, clips and shiny details</p><span class="status">COMING SOON</span></article>
-</div><p class="note">This is the visual storefront preview. Products, prices, ordering and secure checkout must be added before customers can purchase. Do not advertise items as available until you have a real supplier or approved affiliate links.</p>
+<article class="product" data-category="tops">
+<div class="product-art">BABYDOLL CLUB<br>♡<br>LACE-TRIM TOP</div>
+<h3>Lace-Trim Baby Tee</h3>
+<p>Black knit V-neck tee with white lace trim. Slim fit.</p>
+<div class="price">$6.54</div>
+<a class="shop-link" href="https://onelink.shein.com/64/6azcv4xwrpyx?ismg_ol=Cv1FGWKNvKu_01_KOC-C" target="_blank" rel="noopener noreferrer sponsored">SHOP NOW</a>
+</article>
+<article class="product" data-category="accessories">
+<div class="product-art">BABYDOLL CLUB<br>♡<br>BOW PATCHWORK TOTE</div>
+<h3>Sweet Bow Patchwork Tote</h3>
+<p>Striped and polka-dot patchwork tote with ruffle and bow details.</p>
+<div class="price">$10.71</div>
+<a class="shop-link" href="https://onelink.shein.com/64/6azelgc22ja0?ismg_ol=6wA1AeHO1ug_01_KOC-C" target="_blank" rel="noopener noreferrer sponsored">SHOP NOW</a>
+</article>
+</div>
+<p class="note">BABYDOLL CLUB may earn a commission if you shop through our links. Product prices and availability are set by SHEIN and may change. Purchases are completed on SHEIN, not on this website.</p>
 </section></div></div>
 </main>
 <footer><strong>BABYDOLL CLUB</strong><p>CHOCOLATE BROWN · BABY PINK · Y2K FOREVER</p></footer>
